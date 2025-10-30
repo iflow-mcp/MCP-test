@@ -1,9 +1,12 @@
 {
-  "name": "mcp-test",
+  "name": "@iflow-mcp/MCP-test",
   "version": "1.0.0",
   "description": "A Node.js MCP (Model Context Protocol) server with basic mocked operations",
   "main": "server.js",
   "type": "module",
+  "bin": {
+    "MCP-test": "mcp-server.js"
+  },
   "scripts": {
     "start": "node server.js",
     "mcp": "node mcp-server.js",
